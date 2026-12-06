@@ -1,0 +1,27 @@
+# Compiled Java files and build output
+out/
+bin/
+*.class
+*.jar
+sources.txt
+
+# Local runtime storage & logs
+data/
+*.log
+*.tmp
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# VS Code & IDE files
+.vscode/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
